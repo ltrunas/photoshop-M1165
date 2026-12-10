@@ -73,6 +73,21 @@ Quan es canvia el color d'un objecte que **ja en té**, el color nou **se suma**
 
 Fixa't que és com **pintar una paret**: abans de la pintura final, s'hi dona una capa d'**imprimació** perquè el color antic no es noti. La capa **BIN** fa de **base neutra**: treu el color original i deixa només la **llum i les ombres**. Els colors que hi poses al damunt (en **mode Color**) s'hi aplicaran de manera neta, sense barrejar-se amb el vermell original.
 
+## <img class="ic" src="svg/ic-palette.svg" alt=""> Els pantalons: Tono/Saturación amb Colorear
+
+Els pantalons han de quedar del **blau marí** de la marca (#1F3A5F). A la carpeta **Canvi pantalons**, la còpia amb la màscara dels pantalons porta a sobre una capa d'ajust **Tono/Saturación**, **retallada**, amb **Colorear** marcat:
+
+![Panell Propiedades de Tono/saturación amb Colorear marcat: Tono 211, Saturación 67 i Luminosidad −48](img/pr5-tono-pantalons.png)
+
+| Control | Valor |
+|---|---|
+| **Colorear** | Marcat |
+| **Tono** | 211 |
+| **Saturación** | 67 |
+| **Luminosidad** | −48 |
+
+Són valors **orientatius**: comprova el resultat amb el **Cuentagotas** (**I**) i afina a ull, perquè depenen de la llum de la foto. Recorda que aquest mètode **no té camp hex**, així que el to només s'hi acosta.
+
 ## <img class="ic" src="svg/ic-mountain.svg" alt=""> El fons i les ombres: deixar que el fons «contagiï» les cames
 
 Dins de **Canvi fons** hi ha **Mask fons** (còpia amb la màscara del fons) i, a sobre, la capa d'ajust **Canvi color** **retallada**, que posa el fons en un gris o un beige neutre. A la captura, l'ajust **Color e intensidad** amb la temperatura, el matís, la intensitat i la saturació retocats (valors orientatius: cada foto demana els seus).
