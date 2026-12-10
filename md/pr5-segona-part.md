@@ -2,6 +2,10 @@
 
 A la segona part de la PR5 tornem a la foto de producte, però amb un objectiu nou: que el fitxer quedi **ordenat**, de manera que es pugui **canviar un color sense tocar la resta**.
 
+![La foto original: sabates vermelles, pantalons grisos i fons blau](img/pr5-foto-original.png)
+
+*La foto de partida: sabates vermelles, pantalons grisos i fons blau.*
+
 ## <img class="ic" src="svg/ic-steps.svg" alt=""> El mètode: el mateix per a cada zona
 
 Es repeteix **quatre vegades** (sabates, sola i cordons, pantalons i fons):
@@ -53,6 +57,10 @@ No tots els canvis es fan igual. Segons el que necessitis:
 | **Mapa de degradado** de tres punts | Quan el color sòlid **no s'assembla al codi** (la mostassa) |
 | **Niveles / Curvas** retallats | Per afinar la llum i que el color quedi com el codi |
 
+La mostassa és un **Mapa de degradado**: es crea amb l'**Editor de degradados**, amb tres punts (ombra, to mitjà i llum).
+
+![Editor de degradados amb un degradat de mostassa fosca a mostassa clara, amb tres detencions](img/pr5-editor-degradat.png)
+
 Totes les capes de color de les sabates estan en **mode Color** i **només una és visible alhora**, per poder exportar cada variant.
 
 ![Variant verda: a Canvi color sabates només té l'ull obert la capa color verd; el blau marí i la mostassa estan amagats](img/pr5-variant-verd.png)
@@ -72,6 +80,10 @@ I la variant **mostassa**. Recorda que aquesta capa és un **Mapa de degradado**
 Quan es canvia el color d'un objecte que **ja en té**, el color nou **se suma** al que hi havia i el resultat es barreja. Per evitar-ho, a sota dels colors s'hi posa una capa d'ajust **Blanco y negro**, anomenada **BIN**, retallada a la còpia amb màscara. N'hi ha una a **cada zona de les sabates**: la del cuir (a **Canvi color sabates**) i la de la sola i els cordons (a **Base sabates**).
 
 Fixa't que és com **pintar una paret**: abans de la pintura final, s'hi dona una capa d'**imprimació** perquè el color antic no es noti. La capa **BIN** fa de **base neutra**: treu el color original i deixa només la **llum i les ombres**. Els colors que hi poses al damunt (en **mode Color**) s'hi aplicaran de manera neta, sense barrejar-se amb el vermell original.
+
+![Panell Propiedades de la capa Blanco y negro (BIN) amb els sis colors (rojos, amarillos, verdes, cianes, azules i magentas)](img/pr5-bin-propietats.png)
+
+La capa **BIN** és una capa d'ajust **Blanco y negro**. Al panell **Propiedades** pots retocar cada color per aclarir o enfosquir la zona abans de posar-hi el color nou.
 
 ## <img class="ic" src="svg/ic-palette.svg" alt=""> Els pantalons: Tono/Saturación amb Colorear
 
