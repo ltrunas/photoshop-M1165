@@ -63,6 +63,10 @@ A l'exemple, només l'**ull** de **color verd** és obert: així la sabata surt 
 
 I aquí la variant **blau marí**: s'ha amagat el verd i s'ha mostrat el blau.
 
+![Variant mostassa: només té l'ull obert la capa color mostassa, que és un Mapa de degradado](img/pr5-variant-mostassa.png)
+
+I la variant **mostassa**. Recorda que aquesta capa és un **Mapa de degradado** de tres punts (ombra, to mitjà i llum) i no un color sòlid.
+
 ### La capa de blanc i negre (BIN)
 
 Quan es canvia el color d'un objecte que **ja en té**, el color nou **se suma** al que hi havia i el resultat es barreja. Per evitar-ho, a sota dels colors s'hi posa una capa d'ajust **Blanco y negro**, anomenada **BIN**, retallada a la còpia amb màscara. N'hi ha una a **cada zona de les sabates**: la del cuir (a **Canvi color sabates**) i la de la sola i els cordons (a **Base sabates**).
