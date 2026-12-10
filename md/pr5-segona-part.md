@@ -29,6 +29,17 @@ Un PSD ordenat s'entén d'una ullada. L'**ordre de les carpetes** és el mateix 
 
 ![Panell Capas amb les cinc carpetes tancades i la imatge base al final](img/pr5-carpetes.png)
 
+I així queda **tot desplegat**. Fixa't en què hi ha dins de cada carpeta: a sota la còpia amb la màscara i a sobre els ajustos amb la fletxeta de **retall**.
+
+![Estructura completa: Canvi color sabates (color blau marí, color verd, color mostassa, BIN, Mask vermell), Base sabates (BIN, Mask sola i cordons), Canvi pantalons (Tono/saturació, màscara dels pantalons), Canvi fons (Ombres cames, Mask cames, Canvi color, Mask fons) i Imatge base](img/pr5-estructura-capes.png)
+
+| Carpeta | De baix a dalt |
+|---|---|
+| **Canvi color sabates** | **Mask vermell** (cuir), **BIN** i les tres capes de color (mostassa, verd, blau marí) |
+| **Base sabates** | **Mask sola i cordons** i la seva capa **BIN** |
+| **Canvi pantalons** | Còpia amb la màscara dels pantalons i **Tono/saturación** retallada |
+| **Canvi fons** | **Mask fons** + **Canvi color**, i la carpeta **Ombres cames** (**Mask cames** + capa **Ombres**) |
+
 Dins de cada carpeta: **a sota** la còpia amb la màscara (**Mask…**) i **a sobre** els ajustos retallats. Posa **noms clars** a totes les capes i carpetes; et simplificaran la vida quan hagis de canviar un color.
 
 ## <img class="ic" src="svg/ic-palette.svg" alt=""> Tipus de canvi de color
@@ -46,7 +57,7 @@ Totes les capes de color de les sabates estan en **mode Color** i **només una �
 
 ### La capa de blanc i negre (BIN)
 
-Quan es canvia el color d'un objecte que **ja en té**, el color nou **se suma** al que hi havia i el resultat es barreja. Per evitar-ho, a sota dels colors s'hi posa una capa d'ajust **Blanco y negro**, anomenada **BIN**.
+Quan es canvia el color d'un objecte que **ja en té**, el color nou **se suma** al que hi havia i el resultat es barreja. Per evitar-ho, a sota dels colors s'hi posa una capa d'ajust **Blanco y negro**, anomenada **BIN**, retallada a la còpia amb màscara. N'hi ha una a **cada zona de les sabates**: la del cuir (a **Canvi color sabates**) i la de la sola i els cordons (a **Base sabates**).
 
 Fixa't que és com **pintar una paret**: abans de la pintura final, s'hi dona una capa d'**imprimació** perquè el color antic no es noti. La capa **BIN** fa de **base neutra**: treu el color original i deixa només la **llum i les ombres**. Els colors que hi poses al damunt (en **mode Color**) s'hi aplicaran de manera neta, sense barrejar-se amb el vermell original.
 
