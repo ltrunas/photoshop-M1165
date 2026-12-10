@@ -55,6 +55,10 @@ No tots els canvis es fan igual. Segons el que necessitis:
 
 Totes les capes de color de les sabates estan en **mode Color** i **només una és visible alhora**, per poder exportar cada variant.
 
+![Variant verda: a Canvi color sabates només té l'ull obert la capa color verd; el blau marí i la mostassa estan amagats](img/pr5-variant-verd.png)
+
+A l'exemple, només l'**ull** de **color verd** és obert: així la sabata surt verda. Per canviar de variant, **amaga** aquest color i **mostra** un altre.
+
 ### La capa de blanc i negre (BIN)
 
 Quan es canvia el color d'un objecte que **ja en té**, el color nou **se suma** al que hi havia i el resultat es barreja. Per evitar-ho, a sota dels colors s'hi posa una capa d'ajust **Blanco y negro**, anomenada **BIN**, retallada a la còpia amb màscara. N'hi ha una a **cada zona de les sabates**: la del cuir (a **Canvi color sabates**) i la de la sola i els cordons (a **Base sabates**).
